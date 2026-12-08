@@ -1,0 +1,10 @@
+const fs = require("fs");
+const j = JSON.parse(fs.readFileSync("src/data/jokers.json", "utf8")).list;
+const c = JSON.parse(fs.readFileSync("src/data/consumables.json", "utf8")).list;
+const sc = fs.readFileSync("src/engine/scoring.ts", "utf8");
+const st = fs.readFileSync("src/engine/store.ts", "utf8");
+const jt = [...new Set(j.map((x) => x.effect.type))];
+const ct = [...new Set(c.map((x) => x.effect.type))];
+const has = (src, t) => src.includes('"' + t + '"') || src.includes("'" + t + "'");
+console.log("joker types:", jt.length, "missing in scoring.ts:", jt.filter((t) => !has(sc, t)));
+console.log("consumable types:", ct.length, "missing in store.ts:", ct.filter((t) => !has(st, t)));

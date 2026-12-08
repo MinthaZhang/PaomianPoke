@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0d1712;
+  font-family: "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  color: #fff6e0;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+@layer components {
+  .felt-bg {
+    background-color: #14261f;
+    background-image: radial-gradient(circle at 50% 28%, #2c5741 0%, #16291f 55%, #0b130e 100%);
+  }
+
+  .paper-bg {
+    background-color: #ffefd0;
+    background-image: radial-gradient(circle at 30% 20%, #fff8e6 0%, #f7dfae 70%, #eccf96 100%);
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-1 rounded-xl border-[3px] border-ink px-3 py-2 font-bold text-ink transition-transform active:translate-y-[2px] active:shadow-none;
+    box-shadow: 0 4px 0 #1a1a1a;
+  }
+  .btn:disabled {
+    @apply cursor-not-allowed opacity-40;
+    box-shadow: 0 4px 0 #1a1a1a;
+  }
+  .btn-noodle {
+    @apply btn bg-noodle;
+  }
+  .btn-hot {
+    @apply btn bg-hot text-white;
+  }
+  .btn-blue {
+    @apply btn bg-chilly text-white;
+  }
+  .btn-paper {
+    @apply btn bg-paper;
+  }
+  .btn-ghost {
+    @apply btn bg-white/10 text-cream;
+  }
+
+  .panel {
+    @apply rounded-2xl border-[3px] border-ink/80 bg-black/30 backdrop-blur-sm;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-lg border-2 border-ink px-2 py-0.5 text-xs font-bold;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .text-outline {
+    -webkit-text-stroke: 2px #1a1a1a;
+    paint-order: stroke fill;
+  }
+
+  .tilt-card {
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+}
+
+/* 卡面 SVG 自适应 */
+.card-art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rarity-common {
+  --rarity: #c9c9c9;
+}
+.rarity-uncommon {
+  --rarity: #4dffb8;
+}
+.rarity-rare {
+  --rarity: #ff5f6d;
+}
+.rarity-legendary {
+  --rarity: #ffd93d;
+}
+
+.legendary-frame {
+  background: linear-gradient(120deg, #ffd93d, #ff8c42, #ff5f6d, #ffd93d);
+  background-size: 200% 200%;
+  animation: shine 2.4s linear infinite;
+}
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.16;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='60' height='60' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
+
+/* 版本（foil / holo / poly / negative）光效 */
+.edition-foil::after,
+.edition-holo::after,
+.edition-poly::after,
+.edition-negative::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  mix-blend-mode: screen;
+}
+
+.edition-foil::after {
+  background: linear-gradient(115deg, transparent 30%, rgba(120, 190, 255, 0.65) 48%, transparent 62%);
+}
+
+.edition-holo::after {
+  background: linear-gradient(115deg, rgba(255, 90, 120, 0.55), rgba(120, 220, 255, 0.5) 40%, rgba(255, 220, 90, 0.55) 70%, transparent);
+  opacity: 0.75;
+}
+
+.edition-poly::after {
+  background: conic-gradient(from 0deg, #ff5f6d, #ffd93d, #4dffb8, #4aa8ff, #b06bff, #ff5f6d);
+  opacity: 0.4;
+}
+
+.edition-negative::after {
+  box-shadow: inset 0 0 0 3px rgba(180, 60, 255, 0.9);
+  background: radial-gradient(circle at 50% 50%, transparent 55%, rgba(120, 20, 200, 0.5));
+}
+
+/* 滚动区（手机小屏横向滚动卡牌） */
+.scroll-x {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+.scroll-x::-webkit-scrollbar {
+  height: 0;
+}
+
+/* 数字跳动 */
+.num-bump {
+  animation: bump 0.28s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+@keyframes bump {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+
+/* 跳字 */
+@keyframes riseFade {
+  0% { transform: translate(-50%, 6px) scale(0.8); opacity: 0; }
+  25% { transform: translate(-50%, -6px) scale(1.1); opacity: 1; }
+  100% { transform: translate(-50%, -46px) scale(1); opacity: 0; }
+}
+.float-label {
+  animation: riseFade 1s ease-out forwards;
+}

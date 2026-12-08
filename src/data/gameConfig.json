@@ -1,0 +1,538 @@
+{
+ "meta": {
+  "title": "泡面牌",
+  "subtitle": "一包泡面的赌命人生",
+  "version": "0.1.0",
+  "character": {
+   "name": "泡面",
+   "tag": "大二男大学生",
+   "desc": "穿卫衣、熬夜打牌、生活费见底的青年男大学生"
+  },
+  "faceNames": {
+   "J": "牛冰",
+   "Q": "洋屁",
+   "K": "钟元"
+  }
+ },
+ "term": {
+  "chips": "排面值",
+  "mult": "嘴硬倍率",
+  "money": "生活费",
+  "currency": "¥",
+  "joker": "泡面牌",
+  "consumable": "消耗品",
+  "tarot": "候面牌",
+  "planet": "219牌",
+  "spectral": "社死牌",
+  "blind": {
+   "small": "小测",
+   "big": "期中",
+   "boss": "期末"
+  },
+  "score": "嘴硬总分"
+ },
+ "suits": [
+  {
+   "id": "H",
+   "name": "浪漫",
+   "label": "♥浪漫",
+   "desc": "代表舔狗与♦抠门并存的恋爱操作",
+   "svg": "<path d=\"M50 88 C16 64 14 34 33 25 C44 20 50 30 50 37 C50 30 56 20 67 25 C86 34 84 64 50 88 Z\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+  },
+  {
+   "id": "S",
+   "name": "虚荣",
+   "label": "♠虚荣",
+   "desc": "代表山寨耐克、跟风(三条)买主机等面子工程",
+   "svg": "<path d=\"M50 12 C35 34 14 46 14 62 C14 77 29 85 42 76 C47 73 49 68 50 63 C51 68 53 73 58 76 C71 85 86 77 86 62 C86 46 65 34 50 12 Z\" fill=\"#2b2d42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M42 69 L58 69 L54 90 L46 90 Z\" fill=\"#2b2d42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+  },
+  {
+   "id": "D",
+   "name": "抠门",
+   "label": "♦抠门",
+   "desc": "代表嫌15元食堂贵却买20元面包",
+   "svg": "<path d=\"M50 10 L88 50 L50 90 L12 50 Z\" fill=\"#ff8fa3\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+  },
+  {
+   "id": "C",
+   "name": "阴暗",
+   "label": "♣阴暗",
+   "desc": "代表偷偷踩床、泼油汤等小动作",
+   "svg": "<circle cx=\"50\" cy=\"34\" r=\"17\" fill=\"#2f6b3f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"32\" cy=\"62\" r=\"17\" fill=\"#2f6b3f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"68\" cy=\"62\" r=\"17\" fill=\"#2f6b3f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M44 62 L56 62 L52 90 L48 90 Z\" fill=\"#2f6b3f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/>"
+  }
+ ],
+ "ranks": [
+  {
+   "rank": "2",
+   "label": "2",
+   "chips": 2
+  },
+  {
+   "rank": "3",
+   "label": "3",
+   "chips": 3
+  },
+  {
+   "rank": "4",
+   "label": "4",
+   "chips": 4
+  },
+  {
+   "rank": "5",
+   "label": "5",
+   "chips": 5
+  },
+  {
+   "rank": "6",
+   "label": "6",
+   "chips": 6
+  },
+  {
+   "rank": "7",
+   "label": "7",
+   "chips": 7
+  },
+  {
+   "rank": "8",
+   "label": "8",
+   "chips": 8
+  },
+  {
+   "rank": "9",
+   "label": "9",
+   "chips": 9
+  },
+  {
+   "rank": "10",
+   "label": "10",
+   "chips": 10
+  },
+  {
+   "rank": "J",
+   "label": "J",
+   "chips": 10
+  },
+  {
+   "rank": "Q",
+   "label": "Q",
+   "chips": 10
+  },
+  {
+   "rank": "K",
+   "label": "K",
+   "chips": 10
+  },
+  {
+   "rank": "A",
+   "label": "A",
+   "chips": 11
+  }
+ ],
+ "hands": [
+  {
+   "id": "highCard",
+   "name": "挽尊",
+   "originalName": "高牌",
+   "label": "挽尊(高牌)",
+   "desc": "没牌硬出，只能挽尊(高牌)",
+   "baseChips": 5,
+   "baseMult": 1,
+   "levelChips": 10,
+   "levelMult": 1,
+   "secret": false
+  },
+  {
+   "id": "pair",
+   "name": "精算",
+   "originalName": "一对",
+   "label": "精算(一对)",
+   "desc": "精打细算，先出一对",
+   "baseChips": 10,
+   "baseMult": 2,
+   "levelChips": 15,
+   "levelMult": 1,
+   "secret": false
+  },
+  {
+   "id": "twoPair",
+   "name": "牌坊",
+   "originalName": "两对",
+   "label": "牌坊(两对)",
+   "desc": "又当又立",
+   "baseChips": 20,
+   "baseMult": 2,
+   "levelChips": 20,
+   "levelMult": 1,
+   "secret": false
+  },
+  {
+   "id": "three",
+   "name": "跟风",
+   "originalName": "三条",
+   "label": "跟风(三条)",
+   "desc": "别人都有我也要",
+   "baseChips": 30,
+   "baseMult": 3,
+   "levelChips": 20,
+   "levelMult": 2,
+   "secret": false
+  },
+  {
+   "id": "straight",
+   "name": "消费链",
+   "originalName": "顺子",
+   "label": "消费链(顺子)",
+   "desc": "消费链(顺子)怎么在降级",
+   "baseChips": 30,
+   "baseMult": 4,
+   "levelChips": 30,
+   "levelMult": 3,
+   "secret": false
+  },
+  {
+   "id": "flush",
+   "name": "随大流",
+   "originalName": "同花",
+   "label": "随大流(同花)",
+   "desc": "大家都干了",
+   "baseChips": 35,
+   "baseMult": 4,
+   "levelChips": 15,
+   "levelMult": 2,
+   "secret": false
+  },
+  {
+   "id": "fullHouse",
+   "name": "小众哥",
+   "originalName": "葫芦",
+   "label": "小众哥(葫芦)",
+   "desc": "众人皆醉我独醒",
+   "baseChips": 40,
+   "baseMult": 4,
+   "levelChips": 25,
+   "levelMult": 2,
+   "secret": false
+  },
+  {
+   "id": "four",
+   "name": "小丑时刻",
+   "originalName": "四条",
+   "label": "小丑时刻(四条)",
+   "desc": "小丑降临",
+   "baseChips": 60,
+   "baseMult": 7,
+   "levelChips": 30,
+   "levelMult": 3,
+   "secret": false
+  },
+  {
+   "id": "straightFlush",
+   "name": "小丑传说",
+   "originalName": "同花顺",
+   "label": "小丑传说(同花顺)",
+   "desc": "永恒的小丑传说(同花顺)",
+   "baseChips": 100,
+   "baseMult": 8,
+   "levelChips": 40,
+   "levelMult": 4,
+   "secret": false
+  },
+  {
+   "id": "five",
+   "name": "五条",
+   "originalName": "五条",
+   "label": "五条",
+   "desc": "",
+   "baseChips": 120,
+   "baseMult": 12,
+   "levelChips": 35,
+   "levelMult": 3,
+   "secret": true
+  },
+  {
+   "id": "flushHouse",
+   "name": "同花葫芦",
+   "originalName": "同花葫芦",
+   "label": "同花葫芦",
+   "desc": "",
+   "baseChips": 140,
+   "baseMult": 14,
+   "levelChips": 40,
+   "levelMult": 3,
+   "secret": true
+  },
+  {
+   "id": "flushFive",
+   "name": "同花五条",
+   "originalName": "同花五条",
+   "label": "同花五条",
+   "desc": "",
+   "baseChips": 160,
+   "baseMult": 16,
+   "levelChips": 50,
+   "levelMult": 3,
+   "secret": true
+  }
+ ],
+ "antes": [
+  {
+   "ante": 1,
+   "label": "大一上",
+   "base": 300,
+   "small": 300,
+   "big": 450,
+   "boss": 600
+  },
+  {
+   "ante": 2,
+   "label": "大一下",
+   "base": 800,
+   "small": 800,
+   "big": 1200,
+   "boss": 1600
+  },
+  {
+   "ante": 3,
+   "label": "大二上",
+   "base": 2000,
+   "small": 2000,
+   "big": 3000,
+   "boss": 4000
+  },
+  {
+   "ante": 4,
+   "label": "大二下",
+   "base": 5000,
+   "small": 5000,
+   "big": 7500,
+   "boss": 10000
+  },
+  {
+   "ante": 5,
+   "label": "大三上",
+   "base": 11000,
+   "small": 11000,
+   "big": 16500,
+   "boss": 22000
+  },
+  {
+   "ante": 6,
+   "label": "大三下",
+   "base": 20000,
+   "small": 20000,
+   "big": 30000,
+   "boss": 40000
+  },
+  {
+   "ante": 7,
+   "label": "大四上",
+   "base": 35000,
+   "small": 35000,
+   "big": 52500,
+   "boss": 70000
+  },
+  {
+   "ante": 8,
+   "label": "大四下",
+   "base": 50000,
+   "small": 50000,
+   "big": 75000,
+   "boss": 100000
+  }
+ ],
+ "blindScale": {
+  "small": 1,
+  "big": 1.5,
+  "boss": 2
+ },
+ "bosses": [
+  {
+   "id": "boss1",
+   "name": "考场外的五分钟",
+   "desc": "忍不住先偷吃一口，手牌莫名其妙少了",
+   "rule": "每次出牌后随机弃掉 2 张手牌",
+   "effect": {
+    "type": "hook",
+    "cards": 2,
+    "icon": "small"
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#3a86ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(20.0,22.0) scale(0.8) rotate(0 50 50)\"><path d=\"M12 50 H88 Q86 84 50 84 Q14 84 12 50 Z\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M12 50 H88\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M34 50 q-6 -8 0 -14 M50 50 q-6 -10 0 -18 M66 50 q-6 -8 0 -14\" fill=\"none\" stroke=\"#ff7b3d\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">小测</text></svg>"
+  },
+  {
+   "id": "boss2",
+   "name": "提前回寝的C先生",
+   "desc": "本关所有【♣阴暗花色】牌全部失效",
+   "rule": "所有梅花牌失效(Debuff)",
+   "effect": {
+    "type": "debuffSuit",
+    "suit": "C",
+    "icon": "boss"
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#6a040f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(19.0,19.0) scale(0.82) rotate(0 50 50)\"><path d=\"M50 12 C30 12 20 28 20 46 C20 58 26 64 32 68 L32 84 L68 84 L68 68 C74 64 80 58 80 46 C80 28 70 12 50 12 Z\" fill=\"#f1f1f1\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><circle cx=\"64\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><path d=\"M46 60 L50 68 L54 60 Z\" fill=\"#1a1a1a\"/><path d=\"M40 84 v-12 M50 84 v-12 M60 84 v-12\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">期末</text></svg>"
+  },
+  {
+   "id": "boss3",
+   "name": "逛商场的W女士",
+   "desc": "每打出一张牌就自动扣除 1 元生活费",
+   "rule": "每打出一张牌损失 $1",
+   "effect": {
+    "type": "cardCost",
+    "money": 1,
+    "icon": "big"
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#ff006e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-60 0 L-20 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M-20 0 L20 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M20 0 L60 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M60 0 L100 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M100 0 L140 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(21.0,21.0) scale(0.78) rotate(0 50 50)\"><rect x=\"20\" y=\"8\" width=\"60\" height=\"84\" rx=\"8\" fill=\"#9be7ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"28\" y=\"16\" width=\"44\" height=\"20\" rx=\"4\" fill=\"#123\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">期中</text></svg>"
+  },
+  {
+   "id": "boss4",
+   "name": "水房占满的双手",
+   "desc": "双手占满无法弃牌，只能硬着头皮出",
+   "rule": "本关初始弃牌次数为 0",
+   "effect": {
+    "type": "noDiscards",
+    "icon": "boss"
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#6a040f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(19.0,19.0) scale(0.82) rotate(0 50 50)\"><path d=\"M50 12 C30 12 20 28 20 46 C20 58 26 64 32 68 L32 84 L68 84 L68 68 C74 64 80 58 80 46 C80 28 70 12 50 12 Z\" fill=\"#f1f1f1\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><circle cx=\"64\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><path d=\"M46 60 L50 68 L54 60 Z\" fill=\"#1a1a1a\"/><path d=\"M40 84 v-12 M50 84 v-12 M60 84 v-12\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">期末</text></svg>"
+  },
+  {
+   "id": "boss5",
+   "name": "透支的花呗",
+   "desc": "只有一次出牌机会，成败在此一举",
+   "rule": "本关只能出 1 次牌（但目标分降低）",
+   "effect": {
+    "type": "oneHand",
+    "targetScale": 0.6,
+    "icon": "big"
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#ff006e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-60 0 L-20 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M-20 0 L20 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M20 0 L60 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M60 0 L100 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M100 0 L140 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(21.0,21.0) scale(0.78) rotate(0 50 50)\"><rect x=\"20\" y=\"8\" width=\"60\" height=\"84\" rx=\"8\" fill=\"#9be7ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"28\" y=\"16\" width=\"44\" height=\"20\" rx=\"4\" fill=\"#123\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">期中</text></svg>"
+  },
+  {
+   "id": "boss6",
+   "name": "萝卜丁口红",
+   "desc": "生活费见底的终极考验，目标排面翻倍",
+   "rule": "超大目标分数（正常 Boss 的 2 倍）",
+   "effect": {
+    "type": "wall",
+    "targetScale": 2,
+    "icon": "boss"
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#6a040f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(19.0,19.0) scale(0.82) rotate(0 50 50)\"><path d=\"M50 12 C30 12 20 28 20 46 C20 58 26 64 32 68 L32 84 L68 84 L68 68 C74 64 80 58 80 46 C80 28 70 12 50 12 Z\" fill=\"#f1f1f1\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><circle cx=\"64\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><path d=\"M46 60 L50 68 L54 60 Z\" fill=\"#1a1a1a\"/><path d=\"M40 84 v-12 M50 84 v-12 M60 84 v-12\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">期末</text></svg>"
+  }
+ ],
+ "rules": {
+  "deckSize": 52,
+  "handSize": 8,
+  "hands": 4,
+  "discards": 3,
+  "maxSelect": 5,
+  "jokerSlots": 5,
+  "consumableSlots": 2,
+  "shopSlots": 3,
+  "startMoney": 4,
+  "moneyFloor": -20,
+  "interestPer": 5,
+  "interestCap": 5,
+  "blindReward": {
+   "small": 3,
+   "big": 4,
+   "boss": 5
+  },
+  "handReward": 1,
+  "rerollBase": 5,
+  "rerollStep": 1,
+  "sellRatio": 0.5
+ },
+ "enhancements": [
+  {
+   "id": "bonus",
+   "name": "奖励牌",
+   "desc": "+30 排面值",
+   "color": "#4d96ff"
+  },
+  {
+   "id": "mult",
+   "name": "嘴硬值牌",
+   "desc": "+4 嘴硬倍率",
+   "color": "#ff4d6d"
+  },
+  {
+   "id": "wild",
+   "name": "万能牌",
+   "desc": "可视为任意花色",
+   "color": "#9b5de5"
+  },
+  {
+   "id": "glass",
+   "name": "玻璃牌",
+   "desc": "×2 嘴硬倍率，1/4 碎裂",
+   "color": "#9be7ff"
+  },
+  {
+   "id": "steel",
+   "name": "钢铁牌",
+   "desc": "留在手中 ×1.5 嘴硬倍率",
+   "color": "#8d99ae"
+  },
+  {
+   "id": "gold",
+   "name": "黄金牌",
+   "desc": "回合结束留在手中 +¥3",
+   "color": "#ffd93d"
+  },
+  {
+   "id": "lucky",
+   "name": "幸运牌",
+   "desc": "1/5 +20 嘴硬；1/15 +¥20",
+   "color": "#7ee787"
+  }
+ ],
+ "editions": [
+  {
+   "id": "foil",
+   "name": "闪箔",
+   "desc": "+50 排面值",
+   "color": "#5ee7ff"
+  },
+  {
+   "id": "holo",
+   "name": "镭射",
+   "desc": "+10 嘴硬倍率",
+   "color": "#ff8fa3"
+  },
+  {
+   "id": "poly",
+   "name": "多彩",
+   "desc": "×1.5 嘴硬倍率",
+   "color": "#cbb8ff"
+  },
+  {
+   "id": "negative",
+   "name": "负片",
+   "desc": "槽位 +1",
+   "color": "#2b2d42"
+  }
+ ],
+ "art": {
+  "cardBack": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#8f1d2c\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-60 0 L-20 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M-20 0 L20 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M20 0 L60 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M60 0 L100 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M100 0 L140 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"140\" rx=\"9\" fill=\"none\" stroke=\"#ffd93d\" stroke-width=\"2.5\" opacity=\"0.8\"/><g transform=\"translate(27.0,33.0) scale(0.66) rotate(0 50 50)\"><path d=\"M12 50 H88 Q86 84 50 84 Q14 84 12 50 Z\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M12 50 H88\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M34 50 q-6 -8 0 -14 M50 50 q-6 -10 0 -18 M66 50 q-6 -8 0 -14\" fill=\"none\" stroke=\"#ff7b3d\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><text x=\"60\" y=\"132\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"17\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">泡面牌</text></svg>",
+  "blinds": {
+   "small": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#3a86ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(20.0,22.0) scale(0.8) rotate(0 50 50)\"><path d=\"M12 50 H88 Q86 84 50 84 Q14 84 12 50 Z\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M12 50 H88\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M34 50 q-6 -8 0 -14 M50 50 q-6 -10 0 -18 M66 50 q-6 -8 0 -14\" fill=\"none\" stroke=\"#ff7b3d\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">小测</text></svg>",
+   "big": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#ff006e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M-60 0 L-20 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M-20 0 L20 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M20 0 L60 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M60 0 L100 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M100 0 L140 160\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\"0.12\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(21.0,21.0) scale(0.78) rotate(0 50 50)\"><rect x=\"20\" y=\"8\" width=\"60\" height=\"84\" rx=\"8\" fill=\"#9be7ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"28\" y=\"16\" width=\"44\" height=\"20\" rx=\"4\" fill=\"#123\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"44\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"59\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"30\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"45\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"60\" y=\"74\" width=\"10\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">期中</text></svg>",
+   "boss": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#6a040f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><g transform=\"translate(19.0,19.0) scale(0.82) rotate(0 50 50)\"><path d=\"M50 12 C30 12 20 28 20 46 C20 58 26 64 32 68 L32 84 L68 84 L68 68 C74 64 80 58 80 46 C80 28 70 12 50 12 Z\" fill=\"#f1f1f1\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><circle cx=\"64\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><path d=\"M46 60 L50 68 L54 60 Z\" fill=\"#1a1a1a\"/><path d=\"M40 84 v-12 M50 84 v-12 M60 84 v-12\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><text x=\"60\" y=\"138\" text-anchor=\"middle\" font-family=\"Impact, sans-serif\" font-size=\"18\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"3\" paint-order=\"stroke\">期末</text></svg>"
+  },
+  "faces": {
+   "J": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><ellipse cx=\"60\" cy=\"98\" rx=\"46\" ry=\"54\" fill=\"#7fb2ff\" opacity=\"0.16\"/><path d=\"M8,160 L14,128 C28,112 44,106 60,106 C76,106 92,112 106,128 L112,160 Z\" fill=\"#8a97a6\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M42,108 C46,120 74,120 78,108\" stroke=\"#1a1a1a\" stroke-width=\"3\" fill=\"none\"/><path d=\"M34,124 C44,138 76,138 86,124\" stroke=\"#1a1a1a\" stroke-width=\"2.4\" fill=\"none\" opacity=\"0.45\"/><path d=\"M60,118 L60,140\" stroke=\"#1a1a1a\" stroke-width=\"2.4\" opacity=\"0.5\"/><path d=\"M47,84 L73,84 L73,110 L47,110 Z\" fill=\"#d99365\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M24,44 C24,26 96,26 96,44 L96,74 C96,92 80,100 60,100 C40,100 24,92 24,74 Z\" fill=\"#e8a878\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><circle cx=\"24\" cy=\"62\" r=\"6\" fill=\"#e8a878\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"62\" r=\"6\" fill=\"#e8a878\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M25,52 L25,52 C25,22 95,22 95,52 L95,50 L25,50 Z\" fill=\"#2a231f\"/><path d=\"M25,50 C25,22 95,22 95,50\" stroke=\"#1a1a1a\" stroke-width=\"3\" fill=\"none\"/><rect x=\"25\" y=\"49\" width=\"7\" height=\"16\" fill=\"#2a231f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><rect x=\"88\" y=\"49\" width=\"7\" height=\"16\" fill=\"#2a231f\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><path d=\"M34,42 C42,36 78,36 86,42\" stroke=\"#4a3b34\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"/><path d=\"M33,60 L55,55 L57,61 L35,66 Z\" fill=\"#2a231f\"/><path d=\"M87,60 L65,55 L63,61 L85,66 Z\" fill=\"#2a231f\"/><circle cx=\"44\" cy=\"73\" r=\"3.6\" fill=\"#1a1a1a\"/><circle cx=\"76\" cy=\"73\" r=\"3.6\" fill=\"#1a1a1a\"/><circle cx=\"45.2\" cy=\"71.8\" r=\"1.1\" fill=\"#fff\"/><circle cx=\"77.2\" cy=\"71.8\" r=\"1.1\" fill=\"#fff\"/><path d=\"M60,72 L66,84 L54,84 Z\" fill=\"#d99365\" stroke=\"#1a1a1a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M46,87 Q60,96 74,84\" stroke=\"#1a1a1a\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M74,84 L78,81\" stroke=\"#1a1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"31\" cy=\"72\" r=\"1.4\" fill=\"#2a231f\" opacity=\"0.5\"/><circle cx=\"29\" cy=\"80\" r=\"1.4\" fill=\"#2a231f\" opacity=\"0.5\"/><circle cx=\"34\" cy=\"88\" r=\"1.4\" fill=\"#2a231f\" opacity=\"0.5\"/><circle cx=\"41\" cy=\"94\" r=\"1.4\" fill=\"#2a231f\" opacity=\"0.5\"/><circle cx=\"79\" cy=\"94\" r=\"1.4\" fill=\"#2a231f\" opacity=\"0.5\"/><circle cx=\"86\" cy=\"88\" r=\"1.4\" fill=\"#2a231f\" opacity=\"0.5\"/><circle cx=\"91\" cy=\"80\" r=\"1.4\" fill=\"#2a231f\" opacity=\"0.5\"/><circle cx=\"89\" cy=\"72\" r=\"1.4\" fill=\"#2a231f\" opacity=\"0.5\"/></svg>",
+   "Q": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><ellipse cx=\"60\" cy=\"98\" rx=\"46\" ry=\"54\" fill=\"#ff9ec4\" opacity=\"0.16\"/><path d=\"M24,160 L30,132 C42,116 78,116 90,132 L96,160 Z\" fill=\"#8b3fd6\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M47,118 L60,136 L73,118 L66,112 L60,120 L54,112 Z\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"2.4\"/><path d=\"M48,120 Q60,134 72,120\" stroke=\"#f0c419\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"60\" cy=\"135\" r=\"2.6\" fill=\"#fff3b0\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M54,76 L66,76 L66,112 L54,112 Z\" fill=\"#f7c9a8\" stroke=\"#1a1a1a\" stroke-width=\"2.6\"/><path d=\"M30,42 C30,22 90,22 90,42 L90,66 C90,86 76,96 60,96 C44,96 30,86 30,66 Z\" fill=\"#ffe0c8\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><circle cx=\"30\" cy=\"62\" r=\"5\" fill=\"#ffe0c8\" stroke=\"#1a1a1a\" stroke-width=\"2.6\"/><circle cx=\"90\" cy=\"62\" r=\"5\" fill=\"#ffe0c8\" stroke=\"#1a1a1a\" stroke-width=\"2.6\"/><circle cx=\"30\" cy=\"69\" r=\"1.9\" fill=\"#f0c419\" stroke=\"#1a1a1a\" stroke-width=\"1.3\"/><circle cx=\"90\" cy=\"69\" r=\"1.9\" fill=\"#f0c419\" stroke=\"#1a1a1a\" stroke-width=\"1.3\"/><path d=\"M29,70 L29,46 C29,22 91,22 91,46 L91,70 L80,74 L80,44 C80,34 40,34 40,44 L40,74 Z\" fill=\"#241c1a\" stroke=\"#1a1a1a\" stroke-width=\"3.2\"/><path d=\"M40,44 C44,38 76,38 80,44\" stroke=\"#4a3b34\" stroke-width=\"2\" fill=\"none\" opacity=\"0.55\"/><path d=\"M41,54 L54,51\" stroke=\"#1a1a1a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M79,51 L66,48\" stroke=\"#1a1a1a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M41,61 L55,59 L55,69 L41,69 Z\" fill=\"#ffffff\" fill-opacity=\"0.45\" stroke=\"#1a1a1a\" stroke-width=\"1.7\"/><path d=\"M79,61 L65,59 L65,69 L79,69 Z\" fill=\"#ffffff\" fill-opacity=\"0.45\" stroke=\"#1a1a1a\" stroke-width=\"1.7\"/><path d=\"M55,64 L65,64\" stroke=\"#1a1a1a\" stroke-width=\"1.7\"/><path d=\"M41,61 L34,57\" stroke=\"#1a1a1a\" stroke-width=\"1.7\"/><path d=\"M79,61 L86,57\" stroke=\"#1a1a1a\" stroke-width=\"1.7\"/><path d=\"M44,65 L52,64\" stroke=\"#1a1a1a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M68,64 L76,65\" stroke=\"#1a1a1a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M60,71 L63,79 L57,79 Z\" fill=\"#f7c9a8\" stroke=\"#1a1a1a\" stroke-width=\"1.7\"/><path d=\"M52,86 Q60,83 68,86\" stroke=\"#d94f6a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M68,86 L71,84\" stroke=\"#1a1a1a\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><path d=\"M37,72 L42,77\" stroke=\"#1a1a1a\" stroke-width=\"1.5\" opacity=\"0.3\"/><path d=\"M83,72 L78,77\" stroke=\"#1a1a1a\" stroke-width=\"1.5\" opacity=\"0.3\"/></svg>",
+   "K": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><ellipse cx=\"60\" cy=\"98\" rx=\"46\" ry=\"54\" fill=\"#ffd93d\" opacity=\"0.2\"/><path d=\"M14,160 L20,130 C34,114 46,108 60,108 C74,108 86,114 100,130 L106,160 Z\" fill=\"#2f4f3f\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><path d=\"M46,114 L60,142 L74,114 L60,108 Z\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"2.4\"/><path d=\"M60,114 L66,122 L60,138 L54,122 Z\" fill=\"#b23a48\" stroke=\"#1a1a1a\" stroke-width=\"2.2\"/><path d=\"M20,130 C32,116 44,110 52,112 L46,126 L26,144 Z\" fill=\"#3d6350\" stroke=\"#1a1a1a\" stroke-width=\"2.6\"/><path d=\"M100,130 C88,116 76,110 68,112 L74,126 L94,144 Z\" fill=\"#3d6350\" stroke=\"#1a1a1a\" stroke-width=\"2.6\"/><path d=\"M49,84 L71,84 L71,110 L49,110 Z\" fill=\"#ffd0a8\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"28\" y=\"22\" width=\"64\" height=\"70\" rx=\"19\" fill=\"#ffdfc2\" stroke=\"#1a1a1a\" stroke-width=\"3.5\"/><circle cx=\"28\" cy=\"58\" r=\"6\" fill=\"#ffdfc2\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"58\" r=\"6\" fill=\"#ffdfc2\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M40,34 C48,28 72,28 80,34\" stroke=\"#ffffff\" stroke-width=\"3.4\" fill=\"none\" opacity=\"0.55\"/><path d=\"M28,54 C22,40 27,32 35,31 L37,50 Z\" fill=\"#f2f2f2\" stroke=\"#1a1a1a\" stroke-width=\"2.6\"/><path d=\"M92,54 C98,40 93,32 85,31 L83,50 Z\" fill=\"#f2f2f2\" stroke=\"#1a1a1a\" stroke-width=\"2.6\"/><path d=\"M36,50 C42,46 54,46 58,50\" stroke=\"#f7f7f7\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M84,50 C78,46 66,46 62,50\" stroke=\"#f7f7f7\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"67\" r=\"12\" fill=\"#ffffff\" fill-opacity=\"0.35\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"74\" cy=\"67\" r=\"12\" fill=\"#ffffff\" fill-opacity=\"0.35\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M58,67 L62,67\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M34,63 L28,59\" stroke=\"#1a1a1a\" stroke-width=\"2.4\"/><path d=\"M86,63 L92,59\" stroke=\"#1a1a1a\" stroke-width=\"2.4\"/><circle cx=\"46\" cy=\"68\" r=\"3\" fill=\"#1a1a1a\"/><circle cx=\"74\" cy=\"68\" r=\"3\" fill=\"#1a1a1a\"/><path d=\"M34,74 C38,78 44,79 48,77\" stroke=\"#1a1a1a\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.45\"/><path d=\"M86,74 C82,78 76,79 72,77\" stroke=\"#1a1a1a\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.45\"/><path d=\"M60,66 C64,72 64,80 60,82 C56,80 56,72 60,66 Z\" fill=\"#f2b98f\" stroke=\"#1a1a1a\" stroke-width=\"1.8\"/><path d=\"M60,86 C56,82 46,82 42,86 C46,90 56,90 60,87 Z\" fill=\"#f7f7f7\" stroke=\"#1a1a1a\" stroke-width=\"2.2\"/><path d=\"M60,86 C64,82 74,82 78,86 C74,90 64,90 60,87 Z\" fill=\"#f7f7f7\" stroke=\"#1a1a1a\" stroke-width=\"2.2\"/><path d=\"M50,92 C52,104 68,104 70,92 C68,98 64,100 60,100 C56,100 52,98 50,92 Z\" fill=\"#f7f7f7\" stroke=\"#1a1a1a\" stroke-width=\"2.2\"/><path d=\"M54,90 Q60,94 66,90\" stroke=\"#1a1a1a\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  }
+ },
+ "texts": {
+  "play": "出牌",
+  "discard": "弃牌",
+  "selectHint": "选 1~5 张牌",
+  "shop": "小卖部",
+  "next": "下一关",
+  "reroll": "刷新",
+  "win": "毕业了！",
+  "lose": "挂科了…",
+  "restart": "重新开始"
+ }
+}

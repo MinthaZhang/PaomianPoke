@@ -1,0 +1,622 @@
+{
+ "list": [
+  {
+   "id": "TR_01",
+   "name": "候面者",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "愚者 (The Fool)",
+   "desc": "生成本局上一张使用过的【候面牌】或【219牌】",
+   "originalEffect": "生成本局上一张使用过的塔罗牌或星球牌",
+   "effect": {
+    "type": "fool"
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#7b2cbf\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 10 L72 62 L28 62 Z\" fill=\"#ff5f6d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"10\" r=\"8\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M28 62 L72 62 L76 70 L24 70 Z\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M38 34 L46 46 M62 34 L54 46\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">候</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_02",
+   "name": "热汤人",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "魔术师 (The Magician)",
+   "desc": "将选中的最多 2 张牌增强为【幸运牌】(1/5概率+20嘴硬值，1/15概率+【生活费】20)",
+   "originalEffect": "将选中的最多 2 张牌增强为【幸运牌】(1/5概率+20倍率，1/15概率+$20)",
+   "effect": {
+    "type": "enhance",
+    "enhancement": "lucky",
+    "count": 2
+   },
+   "requiresCards": true,
+   "maxTargets": 2,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#e63946\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M34 70 q-10 -16 2 -28 q8 -8 2 -18\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M54 74 q-10 -18 2 -30 q8 -8 2 -18\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M74 70 q-10 -16 2 -28 q8 -8 2 -18\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffe066\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">汤</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_03",
+   "name": "圣女真卜",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "女皇 (The Empress)",
+   "desc": "将选中的最多 2 张牌增强为【嘴硬值牌】(+4 嘴硬值)",
+   "originalEffect": "将选中的最多 2 张牌增强为【倍率牌】(+4 倍率)",
+   "effect": {
+    "type": "enhance",
+    "enhancement": "mult",
+    "count": 2
+   },
+   "requiresCards": true,
+   "maxTargets": 2,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#9d4edd\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 84 C18 62 16 36 33 28 C44 23 50 32 50 38 C50 32 56 23 67 28 C84 36 82 62 50 84 Z\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M30 40 q4 -8 12 -8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"0.8\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ff8fa3\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">卜</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_04",
+   "name": "刚毅大帝",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "皇帝 (The Emperor)",
+   "desc": "随机生成最多 2 张【候面牌】",
+   "originalEffect": "随机生成最多 2 张塔罗牌",
+   "effect": {
+    "type": "createTarots",
+    "count": 2
+   },
+   "requiresCards": false,
+   "maxTargets": 2,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#e09f3e\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M14 70 L10 24 L34 42 L50 16 L66 42 L90 24 L86 70 Z\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"55\" r=\"4\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"55\" r=\"4\" fill=\"#5ee7ff\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"55\" r=\"4\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">帝</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_05",
+   "name": "花沟教主",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "教皇 (The Hierophant)",
+   "desc": "将选中的最多 2 张牌增强为【奖励牌】(+30 排面值)",
+   "originalEffect": "将选中的最多 2 张牌增强为【奖励牌】(+30 筹码)",
+   "effect": {
+    "type": "enhance",
+    "enhancement": "bonus",
+    "count": 2
+   },
+   "requiresCards": true,
+   "maxTargets": 2,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#7b2cbf\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M12 50 H88 Q86 84 50 84 Q14 84 12 50 Z\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M12 50 H88\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M34 50 q-6 -8 0 -14 M50 50 q-6 -10 0 -18 M66 50 q-6 -8 0 -14\" fill=\"none\" stroke=\"#ff7b3d\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#7ee787\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">汤</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_06",
+   "name": "W女士",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "恋人 (The Lovers)",
+   "desc": "将选中的 1 张牌增强为【万能牌】(可视为任意花色)",
+   "originalEffect": "将选中的 1 张牌增强为【万能牌】(可视为任意花色)",
+   "effect": {
+    "type": "enhance",
+    "enhancement": "wild",
+    "count": 1
+   },
+   "requiresCards": true,
+   "maxTargets": 1,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#d00070\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 84 C18 62 16 36 33 28 C44 23 50 32 50 38 C50 32 56 23 67 28 C84 36 82 62 50 84 Z\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M30 40 q4 -8 12 -8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"0.8\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffb3c7\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">恋</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_07",
+   "name": "坦克妈妈",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "战车 (The Chariot)",
+   "desc": "将选中的 1 张牌增强为【钢铁牌】(留在手牌中时 ×1.5 嘴硬值)",
+   "originalEffect": "将选中的 1 张牌增强为【钢铁牌】(留在手牌中时 ×1.5 倍率)",
+   "effect": {
+    "type": "enhance",
+    "enhancement": "steel",
+    "count": 1
+   },
+   "requiresCards": true,
+   "maxTargets": 1,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#3a0ca3\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 8 L88 22 V52 q0 30 -38 42 q-38 -12 -38 -42 V22 Z\" fill=\"#8d99ae\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M50 24 V76 M32 42 H68\" stroke=\"#ffd93d\" stroke-width=\"5\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#9be7ff\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">车</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_08",
+   "name": "红头将军",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "正义 (Justice)",
+   "desc": "将选中的 1 张牌增强为【玻璃牌】(×2 嘴硬值，但有 1/4 概率碎裂销毁)",
+   "originalEffect": "将选中的 1 张牌增强为【玻璃牌】(×2 倍率，但有 1/4 概率碎裂销毁)",
+   "effect": {
+    "type": "enhance",
+    "enhancement": "glass",
+    "count": 1
+   },
+   "requiresCards": true,
+   "maxTargets": 1,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#9d0208\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 6 L58 44 L50 52 L42 44 Z\" fill=\"#dfe6ee\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M24 54 H76\" stroke=\"#1a1a1a\" stroke-width=\"8\"/><path d=\"M50 54 V76\" stroke=\"#ffd93d\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"78\" r=\"7\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">义</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_09",
+   "name": "苹果人航",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "隐士 (The Hermit)",
+   "desc": "使当前生活费翻倍（最多增加【生活费】20）",
+   "originalEffect": "使当前金钱翻倍（最多增加 $20）",
+   "effect": {
+    "type": "doubleMoney",
+    "cap": 20
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#e85d04\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 22 C24 14 10 44 18 66 q8 24 32 26 q24 -2 32 -26 C90 44 76 14 50 22 Z\" fill=\"#ff5f6d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M50 24 q0 -14 10 -18 q2 12 -8 18 Z\" fill=\"#7ee787\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M28 44 q4 -8 10 -8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">隐</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_10",
+   "name": "候面圣经",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "命运之轮 (Wheel of Fortune)",
+   "desc": "1/4 概率为你持有的一张【泡面牌】添加闪箔/镭射/多彩版本",
+   "originalEffect": "1/4 概率为你持有的一张小丑牌添加闪箔/镭射/多彩版本",
+   "effect": {
+    "type": "wheelEdition",
+    "chance": 4
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#7209b7\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"50\" r=\"30\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M50 12 V88 M12 50 H88 M23 23 L77 77 M77 23 L23 77\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#ff5f6d\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">轮</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_11",
+   "name": "食面者",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "力量 (Strength)",
+   "desc": "将选中的最多 2 张牌的点数提升 1 级（如 10 变 J，K 变 A）",
+   "originalEffect": "将选中的最多 2 张牌的点数提升 1 级（如 10 变 J，K 变 A）",
+   "effect": {
+    "type": "rankUp",
+    "count": 2
+   },
+   "requiresCards": true,
+   "maxTargets": 2,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#f77f00\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 8 L88 22 V52 q0 30 -38 42 q-38 -12 -38 -42 V22 Z\" fill=\"#8d99ae\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M50 24 V76 M32 42 H68\" stroke=\"#ffd93d\" stroke-width=\"5\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">力</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_12",
+   "name": "黑江邪神",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "倒吊人 (The Hanged Man)",
+   "desc": "永久摧毁选中的最多 2 张手牌（精简卡组核心）",
+   "originalEffect": "永久摧毁选中的最多 2 张手牌（精简卡组核心）",
+   "effect": {
+    "type": "destroy",
+    "count": 2
+   },
+   "requiresCards": true,
+   "maxTargets": 2,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#3d405b\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M22 84 V46 q0 -30 28 -30 q28 0 28 30 v38 l-9 -8 l-9 8 l-10 -8 l-10 8 l-9 -8 Z\" fill=\"#cbb8ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"46\" r=\"6\" fill=\"#1a1a1a\"/><circle cx=\"60\" cy=\"46\" r=\"6\" fill=\"#1a1a1a\"/><path d=\"M44 60 q6 6 12 0\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#cbb8ff\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">吊</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_13",
+   "name": "神圣萝卜",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "死神 (Death)",
+   "desc": "选中 2 张牌，将【左侧】牌完全复制变成【右侧】牌",
+   "originalEffect": "选中 2 张牌，将【左侧】牌完全复制变成【右侧】牌",
+   "effect": {
+    "type": "copyCard",
+    "count": 2
+   },
+   "requiresCards": true,
+   "maxTargets": 2,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#22223b\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 12 C30 12 20 28 20 46 C20 58 26 64 32 68 L32 84 L68 84 L68 68 C74 64 80 58 80 46 C80 28 70 12 50 12 Z\" fill=\"#f1f1f1\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><circle cx=\"64\" cy=\"46\" r=\"9\" fill=\"#1a1a1a\"/><path d=\"M46 60 L50 68 L54 60 Z\" fill=\"#1a1a1a\"/><path d=\"M40 84 v-12 M50 84 v-12 M60 84 v-12\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">死</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_14",
+   "name": "摩根大通",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "节制 (Temperance)",
+   "desc": "获得当前所有持有【泡面牌】的售价总和（最高 【生活费】50）",
+   "originalEffect": "获得当前所有持有小丑牌的售价总和（最高 $50）",
+   "effect": {
+    "type": "sellValueMoney",
+    "cap": 50
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#1b4332\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 12 L92 36 H8 Z\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"14\" y=\"40\" width=\"72\" height=\"40\" fill=\"#e8e8e8\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 44 v32 M40 44 v32 M54 44 v32 M68 44 v32 M82 44 v32\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><rect x=\"8\" y=\"80\" width=\"84\" height=\"8\" fill=\"#c9c9c9\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">节</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_15",
+   "name": "硬盘恶魔",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "恶魔 (The Devil)",
+   "desc": "将选中的 1 张牌增强为【黄金牌】(回合结束留在手里则 +【生活费】3)",
+   "originalEffect": "将选中的 1 张牌增强为【黄金牌】(回合结束留在手里则 +$3)",
+   "effect": {
+    "type": "enhance",
+    "enhancement": "gold",
+    "count": 1
+   },
+   "requiresCards": true,
+   "maxTargets": 1,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#5a189a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><rect x=\"10\" y=\"24\" width=\"80\" height=\"54\" rx=\"5\" fill=\"#8d99ae\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"42\" cy=\"51\" r=\"19\" fill=\"#dfe6ee\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"42\" cy=\"51\" r=\"5\" fill=\"#1a1a1a\"/><path d=\"M56 44 L74 36\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M18 70 h20\" stroke=\"#ffd93d\" stroke-width=\"4\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">魔</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_17",
+   "name": "Switch",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "星星/月亮/太阳/世界",
+   "desc": "将选中的最多 3 张牌转换为【♥浪漫】花色",
+   "originalEffect": "将选中的最多 3 张牌转换为指定单一花色",
+   "effect": {
+    "type": "suitChange",
+    "suit": "H",
+    "count": 3
+   },
+   "requiresCards": true,
+   "maxTargets": 3,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#e63946\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M16 44 q0 -20 20 -20 h28 q20 0 20 20 q6 24 -10 30 q-10 4 -16 -6 H36 q-6 10 -16 6 q-16 -6 -4 -30 Z\" fill=\"#5ee7ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M32 44 h12 M38 38 v12\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"40\" r=\"5\" fill=\"#ff5f6d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"50\" r=\"5\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"11\" fill=\"#1a1a1a\">Switch</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_18",
+   "name": "PS4",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "星星/月亮/太阳/世界",
+   "desc": "将选中的最多 3 张牌转换为【♦抠门】花色",
+   "originalEffect": "将选中的最多 3 张牌转换为指定单一花色",
+   "effect": {
+    "type": "suitChange",
+    "suit": "D",
+    "count": 3
+   },
+   "requiresCards": true,
+   "maxTargets": 3,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#0077b6\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M16 44 q0 -20 20 -20 h28 q20 0 20 20 q6 24 -10 30 q-10 4 -16 -6 H36 q-6 10 -16 6 q-16 -6 -4 -30 Z\" fill=\"#5ee7ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M32 44 h12 M38 38 v12\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"40\" r=\"5\" fill=\"#ff5f6d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"50\" r=\"5\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#9be7ff\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"11\" fill=\"#1a1a1a\">PS4</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_19",
+   "name": "Xbox",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "星星/月亮/太阳/世界",
+   "desc": "将选中的最多 3 张牌转换为【♣阴暗】花色",
+   "originalEffect": "将选中的最多 3 张牌转换为指定单一花色",
+   "effect": {
+    "type": "suitChange",
+    "suit": "C",
+    "count": 3
+   },
+   "requiresCards": true,
+   "maxTargets": 3,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#2f6b3f\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><path d=\"M16 44 q0 -20 20 -20 h28 q20 0 20 20 q6 24 -10 30 q-10 4 -16 -6 H36 q-6 10 -16 6 q-16 -6 -4 -30 Z\" fill=\"#5ee7ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M32 44 h12 M38 38 v12\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"40\" r=\"5\" fill=\"#ff5f6d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"50\" r=\"5\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#7ee787\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"11\" fill=\"#1a1a1a\">Xbox</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "TR_20",
+   "name": "PC",
+   "kind": "tarot",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "星星/月亮/太阳/世界",
+   "desc": "将选中的最多 3 张牌转换为【♠虚荣】花色",
+   "originalEffect": "将选中的最多 3 张牌转换为指定单一花色",
+   "effect": {
+    "type": "suitChange",
+    "suit": "S",
+    "count": 3
+   },
+   "requiresCards": true,
+   "maxTargets": 3,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#2b2d42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#ffffff\" opacity=\"0.14\" stroke=\"#ffffff\" stroke-width=\"2\"/><g transform=\"translate(29.0,31.0) scale(0.62) rotate(0 50 50)\"><rect x=\"8\" y=\"14\" width=\"84\" height=\"56\" rx=\"5\" fill=\"#2b2d42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><rect x=\"14\" y=\"20\" width=\"72\" height=\"44\" fill=\"#9be7ff\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><path d=\"M50 70 v12 M34 86 h32\" stroke=\"#1a1a1a\" stroke-width=\"5\"/><path d=\"M24 52 l14 -14 l10 8 l16 -16\" fill=\"none\" stroke=\"#7ee787\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#5ee7ff\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">PC</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_01",
+   "name": "黄毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【挽尊(高牌)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "highCard",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ff8c42\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅰ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_02",
+   "name": "绿毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【精算(一对)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "pair",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#7ee787\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#2f6b3f\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅱ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_03",
+   "name": "紫毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【牌坊(两对)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "twoPair",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#cbb8ff\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅲ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_04",
+   "name": "红毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【跟风(三条)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "three",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#ff5f6d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffb3c7\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅳ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_05",
+   "name": "蓝毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【消费链(顺子)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "straight",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#4d96ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#9be7ff\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅴ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_06",
+   "name": "粉毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【随大流(同花)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "flush",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#f15bb5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffb3c7\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅵ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_07",
+   "name": "灰毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【小众哥(葫芦)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "fullHouse",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#8d99ae\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#dfe6ee\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅶ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_08",
+   "name": "白毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【小丑时刻(四条)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "four",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#fff6e0\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#bdbdbd\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅷ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "PL_09",
+   "name": "黑毛",
+   "kind": "planet",
+   "cost": 3,
+   "enabled": true,
+   "originalName": "水星/金星/地球/火星等 (9张统称)",
+   "desc": "使【小丑传说(同花顺)】牌型等级 +1（永久提升该牌型基础排面值与嘴硬倍率）",
+   "originalEffect": "升级对应基础牌型 1 级（永久提升该牌型基础排面和基础倍率）",
+   "effect": {
+    "type": "upgradeHand",
+    "hand": "straightFlush",
+    "levels": 1
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#2b2d42\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"12\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"14\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"40\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"66\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"92\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"118\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"12\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"36\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"60\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"84\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><circle cx=\"108\" cy=\"144\" r=\"2.4\" fill=\"#ffffff\" opacity=\"0.2\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"#ffffff\" opacity=\"0.22\"/><g transform=\"translate(17.0,15.0) scale(0.86) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#9b5de5\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M26 56 q-14 8 -12 16 q2 6 16 2\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"50\" rx=\"44\" ry=\"12\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"4\" transform=\"rotate(-18 50 50)\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#ffb3c7\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#8d99ae\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">Ⅸ</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "SP_01",
+   "name": "讨钱",
+   "kind": "spectral",
+   "cost": 4,
+   "enabled": true,
+   "originalName": "献祭 (Immolate)",
+   "desc": "随机摧毁手中 5 张牌，但立即获得 【生活费】20",
+   "originalEffect": "随机摧毁手中 5 张牌，但立即获得 $20",
+   "effect": {
+    "type": "immolate",
+    "destroy": 5,
+    "money": 20
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#0b090a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><path d=\"M60 8 q10 18 0 30 q-10 -12 0 -30 Z\" fill=\"#ffd93d\" opacity=\"0.8\"/><path d=\"M60 20 L92 44 L84 104 L36 104 L28 44 Z\" fill=\"#ffffff\" opacity=\"0.1\" stroke=\"#ffd93d\" stroke-width=\"2\"/><g transform=\"translate(29.0,29.0) scale(0.62) rotate(0 50 50)\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"50\" r=\"25\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><text x=\"50\" y=\"61\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"30\" fill=\"#1a1a1a\">¥</text></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">献</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "SP_02",
+   "name": "炫富",
+   "kind": "spectral",
+   "cost": 4,
+   "enabled": true,
+   "originalName": "灵魂 (The Soul)",
+   "desc": "生成一张【传奇】稀有度的【泡面牌】",
+   "originalEffect": "生成一张【传奇】稀有度的小丑牌",
+   "effect": {
+    "type": "legendary"
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#0b090a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><path d=\"M60 8 q10 18 0 30 q-10 -12 0 -30 Z\" fill=\"#ffd93d\" opacity=\"0.8\"/><path d=\"M60 20 L92 44 L84 104 L36 104 L28 44 Z\" fill=\"#ffffff\" opacity=\"0.1\" stroke=\"#ffd93d\" stroke-width=\"2\"/><g transform=\"translate(29.0,29.0) scale(0.62) rotate(0 50 50)\"><path d=\"M14 70 L10 24 L34 42 L50 16 L66 42 L90 24 L86 70 Z\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"55\" r=\"4\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"55\" r=\"4\" fill=\"#5ee7ff\" stroke=\"#1a1a1a\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"55\" r=\"4\" fill=\"#ff4d6d\" stroke=\"#1a1a1a\" stroke-width=\"2\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">炫</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "SP_03",
+   "name": "刚毅之床",
+   "kind": "spectral",
+   "cost": 4,
+   "enabled": true,
+   "originalName": "黑洞 (Black Hole)",
+   "desc": "使所有牌型一次性全部升级 1 级",
+   "originalEffect": "使所有牌型一次性全部升级 1 级",
+   "effect": {
+    "type": "blackHole"
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#0b090a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><path d=\"M60 8 q10 18 0 30 q-10 -12 0 -30 Z\" fill=\"#cbb8ff\" opacity=\"0.8\"/><path d=\"M60 20 L92 44 L84 104 L36 104 L28 44 Z\" fill=\"#ffffff\" opacity=\"0.1\" stroke=\"#cbb8ff\" stroke-width=\"2\"/><g transform=\"translate(29.0,29.0) scale(0.62) rotate(0 50 50)\"><path d=\"M12 40 H36 V84 H12 Z\" fill=\"#8b5a2b\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M36 60 H96 V84 H36 Z\" fill=\"#ff8fa3\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M30 52 H60 q8 0 8 8 H30 Z\" fill=\"#fff\" stroke=\"#1a1a1a\" stroke-width=\"3\"/><path d=\"M96 44 v40\" stroke=\"#1a1a1a\" stroke-width=\"5\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#cbb8ff\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">床</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "SP_04",
+   "name": "面魂",
+   "kind": "spectral",
+   "cost": 4,
+   "enabled": true,
+   "originalName": "灵质 (Ectoplasm)",
+   "desc": "为你的一张【泡面牌】添加【负片】效果（【泡面牌】槽位+1），但手牌上限 -1",
+   "originalEffect": "为你的一张小丑牌添加【负片】效果（小丑槽位+1），但手牌上限 -1",
+   "effect": {
+    "type": "ectoplasm"
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#0b090a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><path d=\"M60 8 q10 18 0 30 q-10 -12 0 -30 Z\" fill=\"#9be7ff\" opacity=\"0.8\"/><path d=\"M60 20 L92 44 L84 104 L36 104 L28 44 Z\" fill=\"#ffffff\" opacity=\"0.1\" stroke=\"#9be7ff\" stroke-width=\"2\"/><g transform=\"translate(29.0,29.0) scale(0.62) rotate(0 50 50)\"><path d=\"M22 84 V46 q0 -30 28 -30 q28 0 28 30 v38 l-9 -8 l-9 8 l-10 -8 l-10 8 l-9 -8 Z\" fill=\"#cbb8ff\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"46\" r=\"6\" fill=\"#1a1a1a\"/><circle cx=\"60\" cy=\"46\" r=\"6\" fill=\"#1a1a1a\"/><path d=\"M44 60 q6 6 12 0\" fill=\"none\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#9be7ff\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">魂</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  },
+  {
+   "id": "SP_05",
+   "name": "大师之剑",
+   "kind": "spectral",
+   "cost": 4,
+   "enabled": true,
+   "originalName": "生命之符 (Ankh)",
+   "desc": "复制一张随机【泡面牌】，并摧毁其他所有【泡面牌】",
+   "originalEffect": "复制一张随机小丑牌，并摧毁其他所有小丑牌",
+   "effect": {
+    "type": "ankh"
+   },
+   "requiresCards": false,
+   "maxTargets": 0,
+   "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 160\" width=\"120\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"116\" height=\"156\" rx=\"13\" fill=\"#0b090a\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"80\" r=\"46\" fill=\"#ffffff\" opacity=\"0.1\"/><path d=\"M10 12 q50 -8 100 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" opacity=\"0.35\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"96\" height=\"136\" rx=\"8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" opacity=\"0.55\"/><path d=\"M60 8 q10 18 0 30 q-10 -12 0 -30 Z\" fill=\"#ffd93d\" opacity=\"0.8\"/><path d=\"M60 20 L92 44 L84 104 L36 104 L28 44 Z\" fill=\"#ffffff\" opacity=\"0.1\" stroke=\"#ffd93d\" stroke-width=\"2\"/><g transform=\"translate(29.0,29.0) scale(0.62) rotate(0 50 50)\"><path d=\"M50 6 L58 44 L50 52 L42 44 Z\" fill=\"#dfe6ee\" stroke=\"#1a1a1a\" stroke-width=\"4\"/><path d=\"M24 54 H76\" stroke=\"#1a1a1a\" stroke-width=\"8\"/><path d=\"M50 54 V76\" stroke=\"#ffd93d\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"78\" r=\"7\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"3\"/></g><rect x=\"24\" y=\"118\" width=\"72\" height=\"24\" rx=\"12\" fill=\"#ffd93d\" stroke=\"#1a1a1a\" stroke-width=\"2.5\"/><text x=\"60\" y=\"135\" text-anchor=\"middle\" font-family=\"Impact, 'Arial Black', 'Noto Sans SC', sans-serif\" font-size=\"15\" fill=\"#1a1a1a\">剑</text><path d=\"M24,22 L25.3,24.7 L28,26 L25.3,27.3 L24,30 L22.7,27.3 L20,26 L22.7,24.7 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/><path d=\"M96,21 L97.0,23.0 L99,24 L97.0,25.0 L96,27 L95.0,25.0 L93,24 L95.0,23.0 Z\" fill=\"#ffffff\" stroke=\"#1a1a1a\" stroke-width=\"1.6\"/></svg>"
+  }
+ ],
+ "pool": {
+  "tarot": [
+   "TR_01",
+   "TR_02",
+   "TR_03",
+   "TR_04",
+   "TR_05",
+   "TR_06",
+   "TR_07",
+   "TR_08",
+   "TR_09",
+   "TR_10",
+   "TR_11",
+   "TR_12",
+   "TR_13",
+   "TR_14",
+   "TR_15",
+   "TR_17",
+   "TR_18",
+   "TR_19",
+   "TR_20"
+  ],
+  "planet": [
+   "PL_01",
+   "PL_02",
+   "PL_03",
+   "PL_04",
+   "PL_05",
+   "PL_06",
+   "PL_07",
+   "PL_08",
+   "PL_09"
+  ],
+  "spectral": [
+   "SP_01",
+   "SP_02",
+   "SP_03",
+   "SP_04",
+   "SP_05"
+  ]
+ }
+}
