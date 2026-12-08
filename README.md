@@ -6,6 +6,8 @@
 - 电脑宽屏与手机竖屏同一套代码自适应
 - 数据与逻辑完全分离：卡牌名称 / 描述 / 数值 / 插画全在 `src/data/*.json`
 - 表格驱动：改 `cards_design.xlsx` 后跑一个脚本就能重生成全部数据
+- 音效与 BGM 全部用 Web Audio 现场合成，没有任何音频文件；右上角 🎵 可开关 BGM（记住选择）
+- **线上版：https://minthazhang.github.io/PaomianPoke/**
 
 ## 快速开始
 
@@ -29,6 +31,10 @@ scripts/
   preview.py               # 生成 .tmp/preview.html，一屏看全部卡面（美术 QA 用）
   sim.ts                   # 无头文字模拟（打包后跑，验证经济与算分闭环）
   check-effects.cjs        # 校验 JSON 里每种效果类型都被引擎实现
+  decorate.py              # 文本装饰：花色补符号、牌型补原术语
+  handtest.ts              # 牌型判定回归测试
+  deploy_api.py            # 用 GitHub REST API 发布 dist 到 gh-pages
+  push_source.py           # 用 GitHub REST API 同步源码到 main
   shots.mjs / probe.mjs / errcheck.mjs   # 无头 Edge 截图 / 布局量测 / 控制台报错
 src/
   data/                    # 由 sync_excel.py 生成，勿手改
@@ -42,7 +48,8 @@ src/
     hands.ts               # 牌型判定（含四指、捷径、同色、万能牌）
     scoring.ts             # 结算流水线 buildPlan：基础牌型 → 逐张 → 留手牌 → 泡面牌
     store.ts               # zustand 全局状态：开局/出牌/弃牌/商店/结算/道具
-  audio/sfx.ts             # Web Audio 合成音效（无音频文件）
+  audio/sfx.ts             # Web Audio 合成音效（无音频文件，导出共享 AudioContext）
+  audio/music.ts           # lo-fi 循环 BGM（pad + 贝斯 + 拨弦 + 打点，全部现场合成）
   components/              # CardView / JokerView / Sheets / Sheet / Toasts / Svg
   screens/                 # Title / BlindSelect / Table / Shop
   App.tsx  main.tsx  index.css
@@ -76,6 +83,12 @@ src/
 | Ante 1~8 | 大一上 ~ 大四下 |
 
 牌型名：挽尊 / 精算 / 牌坊 / 跟风 / 消费链 / 随大流 / 小众哥 / 小丑时刻 / 小丑传说（另有三条隐藏牌型）。
+
+**术语展示规则**（由 `scripts/decorate.py` 统一处理，表格里写「浪漫」就行，不必自己加符号）：
+
+- 花色词永远带符号：写「浪漫」→ 显示 `♥浪漫`，写「【阴暗花色】」→ 显示 `【♣阴暗花色】`
+- 牌型名永远备注原术语：`随大流(同花)`、`小众哥(葫芦)`、`精算(一对)`…（自定义名与原术语相同的隐藏牌型不带括号）
+- UI 里用 `suitLabel(id)` / `handDisplayName(id)` / `card.label` 取值，别再手写花色名
 人头牌：J 牛冰（肌肉中年男）、Q 洋屁（刻薄瘦中年女）、K 钟元（睿智老教授）。主角「泡面」是个穿卫衣、熬夜打牌的大二男生。
 
 ## 结算流水线（1:1 复刻）
@@ -93,6 +106,32 @@ src/
 - 利息：每存 ¥5 得 ¥1（上限 ¥5）
 - 商店：3 个货位，刷新 ¥5 起每次 +¥1，卖卡回收半价
 - 生活费可以负（和原版一致），但负数无法购买
+
+## 部署到 GitHub Pages
+
+线上地址 https://minthazhang.github.io/PaomianPoke/ ，发布的是 `gh-pages` 分支的构建产物。
+
+```bash
+# 1) 构建（base 自动切成 /PaomianPoke/）
+node node_modules/vite/bin/vite.js build --mode ghpages
+
+# 2) 发布（走 REST API，本机 github.com:443 不通也能推）
+GH_TOKEN=<你的 token> python scripts/deploy_api.py
+
+# 3)（可选）同步源码到 main 分支
+GH_TOKEN=<你的 token> python scripts/push_source.py
+```
+
+- `vite.config.ts` 里 `base` 由 `--mode ghpages` 决定，本地开发仍是 `/`
+- `dist/.nojekyll` 由 `public/.nojekyll` 提供，避免 Pages 跑 Jekyll
+- `scripts/deploy_pages.py` 是走 `git push` 的版本，只在 github.com 可直连时可用
+
+## 测试
+
+```bash
+node scripts/handtest.ts        # 牌型判定回归（经 esbuild 打包后跑，见 .tmp/build_hand.cjs）
+node scripts/check-effects.cjs  # 效果覆盖自检
+```
 
 ## 工具链备忘
 
